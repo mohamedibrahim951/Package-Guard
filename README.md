@@ -5,7 +5,7 @@
 **Supported systems:** Debian, Ubuntu, Linux Mint, Pop!_OS and compatible dpkg/APT distributions.
 
 
-[Read AI DOCS for internal workflow and technical instructions](.ai/AI-DOCS.md).
+This tool have CLI, so AI can use either
 
 ## What is Package Guard?
 
