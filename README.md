@@ -4,7 +4,7 @@
 **Build:** Debian PG  
 **Supported systems:** Debian, Ubuntu, Linux Mint, Pop!_OS and compatible dpkg/APT distributions.
 
-[Read `contribute.md` before contributing](contribute.md).  
+
 [Read AI DOCS for internal workflow and technical instructions](.ai/AI-DOCS.md).
 
 ## What is Package Guard?
